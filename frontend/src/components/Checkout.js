@@ -51,7 +51,7 @@ const Checkout = () => {
                 }
             }
         } catch (err) {
-            console.Error("Error: " + err.message);
+            console.error("Error: " + err.message);
             return;
         }
 
@@ -77,7 +77,7 @@ const Checkout = () => {
                 }
             }
             catch (err) {
-                console.Error("Error: " + err.message);
+                console.error("Error: " + err.message);
             }
     };
     
